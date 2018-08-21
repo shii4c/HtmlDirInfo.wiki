@@ -8,6 +8,7 @@ du の出力を html にしたようなもの。
 ## 使い方
 
 コマンドライン：
+
  `java -jar HtmlDirInfoPutter.jar <対象ディレクトリパス> [オプション]`
 
 オプション
